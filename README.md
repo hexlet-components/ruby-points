@@ -1,6 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=ruby-points">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # ruby-points
 
-[![github action status](https://github.com/hexlet-components/ruby-points/workflows/CI/badge.svg)](https://github.com/hexlet-components/ruby-points/actions)
+[![CI](https://github.com/hexlet-components/ruby-points/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/ruby-points/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/ruby-points/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/ruby-points/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=ruby-points), образовательного проекта.
 
 ## Install
 
@@ -22,9 +36,3 @@ puts get_quadrant(point) # => 1
 
 puts to_string(point) # => '(4, 5)'
 ```
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=ruby-points)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=ruby-points).
